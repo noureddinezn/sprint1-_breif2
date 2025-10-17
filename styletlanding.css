@@ -1,0 +1,421 @@
+body {
+      font-family: "Poppins", sans-serif;
+      background: radial-gradient(circle at top left, #0a0b25, #040517);
+      color: #fff;
+      overflow-x: hidden;
+}
+
+.menu {
+      display: flex;
+      flex-direction: row;
+
+
+      padding: 0 20px;
+}
+
+.logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+}
+
+nav {
+      position: sticky;
+      display: flex;
+      justify-content: space-between;
+}
+
+.linkss {
+      display: flex;
+      gap: 12px;
+
+}
+
+.linkss ul {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+
+}
+
+.linkss ul a {
+      text-decoration: none;
+      color: #fff;
+      padding: 20px;
+}
+
+.linkss button {
+      width: 120px;
+      height: 50px;
+}
+
+.hero {
+      display: flex;
+      justify-content: space-between;
+}
+
+div .text {
+      position: relative;
+      left: 70px;
+      top: 60px;
+      bottom: 50px;
+
+}
+
+.text a {
+      border: 2px solid beige;
+      text-decoration: none;
+      color: white;
+      padding: 8px 20px;
+      border-radius: 4px;
+      position: relative;
+      left: 20px;
+      top: 50px;
+      bottom: 50px;
+
+}
+.text h2{
+      font-size: 50px;
+}
+
+.text a:hover {
+
+      background-color: white;
+      color: black;
+      padding: 8px;
+}
+.footer{
+      box-sizing: border-box;
+      background-color: C23893;
+       width: 1500px;
+  height: 100px;
+  padding: 30px;  
+  border: 0px solid blue;
+ position :relative;
+ right :auto;
+ text-align: center;
+
+}
+.paty2 {
+  
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, auto);
+  gap: 30px;
+  grid-template-areas:
+    "text2 text2 text2"
+    "biografie biografie biografie";
+}
+
+.paty2 .text2 {
+  grid-area: text2;
+      display :flex;
+      flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.paty2 .biografie {
+  grid-area: biografie;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+      display :flex;
+      flex-direction: row;
+      justify-content: space-around;
+      align-items: center;
+      margin-top: 70px;     
+}
+.card{
+      text-align: center;
+      padding:  60px 10px  ;
+      border: 1px solid  #C23893;
+      border-radius: 10px;
+}
+.local {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+  color: white;
+  font-family: Arial, sans-serif;
+ 
+}
+
+.top-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 60px;
+  align-items: center;
+}
+
+.opject img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 20px;
+}
+
+.opject-text h5 {
+  color: #da3fff;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.opject-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 16px;
+}
+
+.opject-text p {
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.bottom-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.invite-text h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.invite-text p {
+  opacity: 0.7;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  max-width: 350px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #a56aff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+.whyus {
+  text-align: center;
+  padding: 4rem 8%;
+}
+
+.whyus h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.highlight {
+  color: #C73293;
+}
+
+.subtitle {
+  color: #aaa;
+  margin-bottom: 3rem;
+}
+
+.grid {
+  display: grid; 
+  grid-template-columns: repeat(auto-fit,  minmax(350px, 1fr));
+  gap: 2rem;
+  
+}
+
+.card {
+  border: 1px solid #C23893;
+  padding: 2rem;
+  text-align: center;
+  
+}
+
+.icon {
+  font-size: 2rem;
+  color: #c153ff;
+  margin-bottom: 1rem;
+}
+
+.card h3 {
+  color: #fff;
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+}
+.card p {
+  color: #aaa;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+/*Sixth Section*/
+
+.sixth-section {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15%;
+    gap: 30rem;
+}
+.sixth-section .part2{
+   font-size: 23px;
+   margin-top: 3rem;;
+
+}
+.sixth-section .part2 h4 {
+    color: #C23893;
+}
+
+.sixth-section .part2 h1 {
+    width: 25rem;
+}
+
+.sixth-section .part2 p {
+    width: 30rem;
+    opacity: 70%;
+}
+
+.sixth-section .img-container {
+    width: 200px;
+}
+
+.sixth-section .img-container img {
+    width: 30rem;
+}
+
+
+
+.sixth-section .blur-bgg {
+    position: absolute;
+    /*mooove element anywhere (based on its parent)*/
+    top: 250rem;
+    left: 5rem;
+    width: 10rem;
+    height: 250px;
+    background: radial-gradient(circle, #4a00e0, #8e2de2);
+    filter: blur(200px);
+    z-index: -1;
+    opacity: 2;
+}
+
+
+/*seventh section*/
+
+.seventh-section {
+    text-align: center;
+    margin-top: 10%;
+}
+
+.testimonials-header h1 {
+    font-size: 40px;
+    color: white;
+}
+
+.testimonials-header .quote {
+    color: #C23893;
+    font-size: 50px;
+}
+
+.testimonials-header p {
+    color: rgba(255, 255, 255, 0.6);
+    width: 40rem;
+    margin: 0 auto 50px auto;
+}
+
+.testimonials-cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 280px;
+    height: 420px;
+}
+
+.testimonial-card img {
+    width: 120%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+.testimonial-card .info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+}
+
+.testimonial-card h3 {
+    margin: 0 70px 0 0;
+    font-size: 18px;
+    color: white;
+}
+
+.testimonial-card p {
+    margin: 12px 70px 0 0;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+}
+
+
+.play-btn {
+    position: absolute;
+    bottom: 15px;
+    right: -20px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid white;
+    border-radius: 20%;
+    width: 40px;
+    height: 40px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.play-btn:hover {
+    background-color: #C23893;
+    border-color: #C23893;
+}
+
+/*footer*/
+
+footer .white-part {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: white;
+    padding: 4%;
+}
+
+footer .white-part a {
+    color: black;
+    text-decoration: none;
+}
+
+footer .white-part a:hover {
+    color: #C23893;
+}
+
+footer .white-part .prd-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .white-part #product {
+    color: #C23893;
+}
